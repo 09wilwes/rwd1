@@ -8,69 +8,76 @@ body {
 }
 
 h1 {
-    color:black ;
-    font-size:56px;
+    color: black;
+    font-size: 56px;
     text-align: center;
     margin: 20px;
 }
 
 h2 {
-    color:black;
-    font-size:36px;
+    color: black;
+    font-size: 36px;
     text-align: center;
     margin: 20px;
 }
 
 h3 {
-    font-size:20px;
+    font-size: 20px;
     text-align: left;
     margin: 20px;
 }
 
-
 p {
-    font-size:20px;
+    font-size: 20px;
     color: black;
     text-align: left;
-    margin:30px;
-    
+    margin: 30px;
+    line-height: 30px;
 }
 
 a {
-  color: blue;
-  font-weight: bold;
-  text-decoration: none;
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
 }
 
 a:hover {
-  text-decoration: underline;
+    text-decoration: underline;
 }
-
 
 footer {
     vertical-align: text-bottom;
     padding-top: 100px;
 }
 
+.bilder {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
 img {
-    margin-left: 30px;
-    margin-right: 10px;
-    border-radius:12px;
-    width:30%;
-    height:auto;
+    border-radius: 12px;
+    width: 30%;
+    max-width: 1200px;
+    height: auto;
     padding: 1%;
 }
 
 img:hover {
-  box-shadow: 0 0 10px 5px rgba(0, 30, 250, 0.8);
+    box-shadow: 0 0 10px 5px rgba(0, 30, 250, 0.8);
 }
 
-@media(max-width: 1350px) {
+@media (max-width: 1350px) {
+    .bilder {
+        flex-direction: column;
+        align-items: center;
+    }
+
     img {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    width: 30%;
-    object-fit: cover;
+        width: 80%;
+        max-width: 500px;
+        object-fit: cover;
     }
 }
